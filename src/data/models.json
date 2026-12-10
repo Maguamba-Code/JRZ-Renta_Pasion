@@ -1,0 +1,122 @@
+[
+  {
+    "id": "crepo",
+    "stageName": "Crepo",
+    "tier": "premium",
+    "imageKey": "crepo",
+    "physicalDescription": "Blanco, Relleno, Coqueto • 28 años",
+    "parodyBio": "Blanco, con suficiente carne para sobrevivir al invierno y una coquetería peligrosa que ya le costó dos actas administrativas. Te jura amor eterno pero es eterno enamorado de todas.",
+    "specs": {
+      "complexion": "Blanco, Relleno",
+      "age": "28 años",
+      "trait": "Coqueto",
+      "highlight": "Te sonríe con malicia mientras calcula tremendo paquetón"
+    },
+    "sessionRate": 2500
+  },
+  {
+    "id": "latouche",
+    "stageName": "Latouche",
+    "tier": "premium",
+    "imageKey": "latouche",
+    "physicalDescription": "Mulato, Delgado, Experiencia • 64 años",
+    "parodyBio": "64 años de puro colmillo, más trucos sucios que un notario y una salud que desafía a la ciencia médica. No corre, no suda y cobra recargo si le pides algo después de las 9:00 PM o sin pastilla azul.",
+    "specs": {
+      "complexion": "Mulato, Delgado",
+      "age": "64 años",
+      "trait": "Experiencia",
+      "highlight": "Incluye testamento falso y consejos que te arruinan la moral"
+    },
+    "sessionRate": 2900
+  },
+  {
+    "id": "prosti",
+    "stageName": "Prosti",
+    "tier": "premium",
+    "imageKey": "prosti",
+    "physicalDescription": "Blanco, Filoso, Todo terreno • 60 años",
+    "parodyBio": "Su nombre artístico no es casualidad ni metáfora. Sesentón filoso, sin escrúpulos y probado en los peores tugurios de Parismina. Le entra a cualquier cosa y acepta periquitos de pago",
+    "specs": {
+      "complexion": "Blanco, Filoso",
+      "age": "60 años",
+      "trait": "Todo terreno",
+      "highlight": "Cero filtros éticos; sobrevive a todo"
+    },
+    "sessionRate": 2750
+  },
+  {
+    "id": "villancico",
+    "stageName": "Villancico",
+    "tier": "extra",
+    "imageKey": "villancico",
+    "physicalDescription": "Moreno, Peludo, Callado • 26 años",
+    "parodyBio": "Parece oso de peluche abandonado en una cantina: moreno, peludo y perturbadoramente callado. Se deja llevar por el momento y aunque es callado trae sorpresón.",
+    "specs": {
+      "complexion": "Moreno, Peludo",
+      "age": "26 años",
+      "trait": "Callado",
+      "highlight": "Te da calor humano y silencio sepulcral al mismo tiempo"
+    },
+    "sessionRate": 1550
+  },
+  {
+    "id": "cherry",
+    "stageName": "Cherry",
+    "tier": "extra",
+    "imageKey": "cherry",
+    "physicalDescription": "Blanco, Pecoso, Oculto • 20 años",
+    "parodyBio": "El más joven del catálogo y el que más cuesta sacar de la casa. Pecoso, oculto y con cara de que todavía le pide permiso a su mamá para llegar tarde después del servicio.",
+    "specs": {
+      "complexion": "Blanco, Pecoso",
+      "age": "20 años",
+      "trait": "Oculto",
+      "highlight": "Especialista en entradas por la puerta de atrás"
+    },
+    "sessionRate": 1490
+  },
+  {
+    "id": "jox",
+    "stageName": "Jox",
+    "tier": "extra",
+    "imageKey": "jox",
+    "physicalDescription": "Moreno, Alto, Box • 23 años",
+    "parodyBio": "Moreno, alto y con ganas de soltar un derechazo en medio del acto. Ideal para majar cabezas, o si te gusta el riesgo innecesario en tu propia cena.",
+    "specs": {
+      "complexion": "Moreno, Alto",
+      "age": "23 años",
+      "trait": "Box",
+      "highlight": "Acompañamiento + intimidación pasivo-agresiva incluida"
+    },
+    "sessionRate": 1650
+  },
+  {
+    "id": "mini",
+    "stageName": "Mini",
+    "tier": "extra",
+    "imageKey": "mini",
+    "physicalDescription": "Blanco, Relleno fino, Afeminado • 21 años",
+    "parodyBio": "Relleno de corte fino, actitud de diva en quiebra y lengua más venenosa que el café de la oficina. Te acompaña a cualquier evento, pero se pasa toda la noche quejandose.",
+    "specs": {
+      "complexion": "Blanco, Relleno fino",
+      "age": "21 años",
+      "trait": "Afeminado",
+      "highlight": "Drama y homosexualidad asegurada"
+    },
+    "sessionRate": 1600
+  },
+  {
+    "id": "manillo",
+    "stageName": "Manillo",
+    "tier": "charral",
+    "imageKey": "manillo",
+    "physicalDescription": "Moreno, De bolsillo, Gemidor • 47 años",
+    "parodyBio": "Edición compacta de dudosa procedencia y edad clasificada como 'expediente reservado'. Cabe debajo de la mesa, gime hasta cuando se sienta en una silla fría y no tiene devolución ni con receta médica.",
+    "specs": {
+      "complexion": "Moreno, De bolsillo",
+      "age": "+40 años",
+      "trait": "Gemidor",
+      "highlight": "Efectos sonoros involuntarios y precio de liquidación"
+    },
+    "sessionRate": 690
+  }
+]

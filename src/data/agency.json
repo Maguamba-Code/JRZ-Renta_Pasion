@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "badge": "Agencia Clandestina de Renta Compañía • Edición Interna",
+    "title": "JRZ Renta Pasión",
+    "subtitle": "Porque la soledad duele, pero pagar por compañía de dudosa calidad al menos te da una buena historia para contar.",
+    "stats": [
+      {
+        "value": "0%",
+        "label": "Malos servicios"
+      },
+      {
+        "value": "100%",
+        "label": "Arrepentimiento post-quincena"
+      },
+      {
+        "value": "24/7",
+        "label": "Discreción (hasta el siguiente encontrón)"
+      },
+      {
+        "value": "8",
+        "label": "Especímenes disponibles"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Quiénes Somos",
+    "title": "Profesionalizamos el mal gusto y la desesperación nocturna.",
+    "paragraphs": [
+      "En JRZ Renta Pasión nacimos de una verdad incómoda: nadie quiere llegar fin de año sin un hombre, ni pasar otro viernes hablando con la pared mientras finge que está 'enfocado en sus proyectos'.",
+      "Por eso reunimos un catálogo selecto —y francamente cuestionable— de acompañantes listos para fingir interés, elevar tu estatus social por un par de horas y desaparecer antes de que la realidad te alcance."
+    ],
+    "pillars": [
+      {
+        "title": "Discreción Negociable",
+        "description": "Guardamos tus secretos bajo llave"
+      },
+      {
+        "title": "Cero Vínculos Reales",
+        "description": "Aquí no se rompen corazones solo nalgas. Transacción limpia, desliz inmediato y cada quien a su casa."
+      },
+      {
+        "title": "Estándares Flexibles",
+        "description": "Desde veteranos de lujo con experiencia sospechosa hasta opciones de bolsillo para quincenas trágicas. Hay para cada nivel de autoestima."
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "velada_gala",
+      "title": "Velada de Gala & Presunción",
+      "category": "Social",
+      "description": "Acompañamiento impecable para cenas, bodas o fiestas corporativas donde necesitas descargar el trozo en algo",
+      "darkJoke": "Incluye 3 modelos listos para darlo todo en cualquier ambiente.",
+      "surcharge": 400,
+      "iconName": "wine"
+    },
+    {
+      "id": "noche_pecado",
+      "title": "Noche de Malas Decisiones",
+      "category": "Nocturno",
+      "description": "Salida privada en ambiente oscuro, copas cargadas y cero palabras con 100% de acción.",
+      "darkJoke": "No cubre fianza, Uber de huida ni pérdida definitiva de la dignidad.",
+      "surcharge": 650,
+      "iconName": "flame"
+    },
+    {
+      "id": "pareja_falsa",
+      "title": "Pareja Falsa para la Familia",
+      "category": "Actuación",
+      "description": "Llévalo a comer con tus papás para que por fin dejen de preguntarte por qué sigues soltero y sospechar de tu estabilidad mental.",
+      "darkJoke": "Cobro extra si el modelo se coquetea a los familiares",
+      "surcharge": 500,
+      "iconName": "users"
+    },
+    {
+      "id": "compania_madrugada",
+      "title": "Rescate de Madrugada",
+      "category": "Emergencia",
+      "description": "Cuando son las 2:00 AM, nadie contesta tus mensajes y estás a un paso de escribirle a quien no debes. Enviamos refuerzos sin dignidad.",
+      "darkJoke": "Llega con ojeras, cero juicio moral y tarifa nocturna abusiva.",
+      "surcharge": 550,
+      "iconName": "moon"
+    },
+    {
+      "id": "terapia_barata",
+      "title": "Consuelo Post-Quincena",
+      "category": "Emocional",
+      "description": "Te escuchan quejarte de tu sueldo y de tu vida amorosa mientras asienten con cara de falsa empatía profesional.",
+      "darkJoke": "Más caro que un psicólogo, pero al menos lo deja seco.",
+      "surcharge": 300,
+      "iconName": "heartCrack"
+    },
+    {
+      "id": "servicio_clandestino",
+      "title": "Encuentro Clandestino VIP",
+      "category": "Confidencial",
+      "description": "Logística en sombras, entradas separadas y negación absoluta en caso de cruzarse con alguien conocido. Ideal para almas pecadoras.",
+      "darkJoke": "Si nos atrapan, el modelo dirá que solo verificando que aun se le para.",
+      "surcharge": 700,
+      "iconName": "eyeOff"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "author": "Cliente Anónimo #402",
+      "role": "Gerente con crisis de mediana edad",
+      "rating": 5,
+      "quote": "Contraté a Latouche para presumir clase en la cena y terminó ligándose a mi jefa y cobrándome los tragos. Servicio 10/10, no volvería a confiar en nadie.",
+      "modelRented": "Latouche"
+    },
+    {
+      "id": "t2",
+      "author": "Víctima de Quincena",
+      "role": "Analista desesperado",
+      "rating": 4,
+      "quote": "Solo me alcanzaba para el paquete Charral con Manillo. Hizo ruidos inexplicables durante toda la cena, pero al menos me quitó el hambre y las ganas de salir otra vez.",
+      "modelRented": "Manillo"
+    },
+    {
+      "id": "t3",
+      "author": "Corazón Roto S.A.",
+      "role": "Superviviente de RRHH",
+      "rating": 5,
+      "quote": "Alquilé a Mini para darle celos a mi ex. Se comió a mi ex, se tomó todo el vino caro y me dió servicio a mi tambien. Valió cada maldito peso.",
+      "modelRented": "Mini"
+    }
+  ]
+}

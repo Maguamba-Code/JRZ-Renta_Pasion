@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #070209;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(136, 19, 55, 0.35), transparent),
+      radial-gradient(ellipse 60% 45% at 85% 20%, rgba(88, 28, 135, 0.28), transparent),
+      radial-gradient(ellipse 50% 40% at 10% 70%, rgba(127, 29, 29, 0.18), transparent);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif-display);
+  }
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(26, 7, 33, 0.82), rgba(11, 3, 15, 0.92));
+  backdrop-filter: blur(14px);
+}

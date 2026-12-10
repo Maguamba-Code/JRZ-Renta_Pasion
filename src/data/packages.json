@@ -1,0 +1,78 @@
+{
+  "packages": [
+    {
+      "id": "premium",
+      "name": "Paquete Premium",
+      "subtitle": "Lujo Oscuro & Descaro VIP",
+      "tagline": "Para quienes tienen presupuesto alto y la moral en números rojos.",
+      "multiplier": 1.5,
+      "featured": true,
+      "perks": [
+        "Finge que le importan tus problemas laborales por 2 horas",
+        "Acuerdo de confidencialidad (anulado si hay chisme jugoso)",
+        "Miradas intensas y cero preguntas incómodas en público",
+        "Prioridad en el catálogo de veteranos y estrellas de la casa"
+      ],
+      "warningNote": "No incluye respeto genuino ni permanencia después de pagar la cuenta.",
+      "badgeColor": "from-rose-600 to-purple-700"
+    },
+    {
+      "id": "extra",
+      "name": "Paquete Extra",
+      "subtitle": "Estándar de Oficina",
+      "tagline": "Calidad decente para salir del apuro antes de que te vean solo.",
+      "multiplier": 1.0,
+      "featured": false,
+      "perks": [
+        "Compañía funcional con conversación nivel elevador",
+        "Fotos estratégicas para fingir vida social en Instagram",
+        "Paciencia limitada para tus anécdotas repetidas",
+        "Retiro silencioso en cuanto se acabe la barra libre"
+      ],
+      "warningNote": "El modelo puede mirar su reloj abiertamente a partir del minuto 45.",
+      "badgeColor": "from-fuchsia-700 to-purple-900"
+    },
+    {
+      "id": "charral",
+      "name": "Paquete Charral",
+      "subtitle": "Baratico de Fin de Quincena",
+      "tagline": "Cuando ya tocaste fondo y solo quieres que alguien respire cerca.",
+      "multiplier": 0.75,
+      "featured": false,
+      "perks": [
+        "Precio de remate porque nadie más reservó hoy",
+        "Sin garantía de puntualidad, higiene emocional ni pudor",
+        "Entrega en esquina mal iluminada o estacionamiento",
+        "Sonidos ambientales y quejidos sin costo adicional"
+      ],
+      "warningNote": "La agencia se deslinda de cualquier secuela psicológica o vergüenza pública.",
+      "badgeColor": "from-zinc-700 to-rose-950"
+    }
+  ],
+  "extras": [
+    {
+      "id": "amnesia",
+      "label": "Cláusula de Amnesia Total",
+      "description": "El modelo jura no reconocerte el lunes en los pasillos de la empresa.",
+      "price": 350
+    },
+    {
+      "id": "alibi",
+      "label": "Coartada Corporativa",
+      "description": "Creamos una excusa creíble de 'junta urgente con clientes' hasta la medianoche.",
+      "price": 240
+    },
+    {
+      "id": "eye_contact",
+      "label": "Derecho a Contacto Visual",
+      "description": "Evita que el modelo se la pase viendo el celular mientras hablas de tu ex.",
+      "price": 290
+    },
+    {
+      "id": "no_attachment",
+      "label": "Seguro Anti-Apego Emocional",
+      "description": "Bofetada verbal preventiva si empiezas a confundir el alquiler con amor.",
+      "price": 190
+    }
+  ]
+}
